@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Resgate do Prêmio - Viva a Sorte</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <main class="page prize-page">
+    <div class="card prize-card">
+      <h1>💰 Resgate do Prêmio</h1>
+      <p class="subtitle">Use o código abaixo para liberar seu valor</p>
+      <div class="code-box" id="codeBox">ABC123XYZ</div>
+      <div class="actions">
+        <button class="secondary-btn" id="copyBtn">Copiar Código</button>
+        <button class="secondary-btn" id="adminBtn">🔐 Área Admin</button>
+      </div>
+
+      <div class="admin-panel hidden" id="adminPanel">
+        <form id="loginForm" class="form-card">
+          <h2>Login Admin</h2>
+          <label for="username">Usuário</label>
+          <input type="text" id="username" placeholder="" autocomplete="username">
+          <label for="password">Senha</label>
+          <input type="password" id="password" placeholder="" autocomplete="current-password">
+          <button type="submit" class="primary-btn">Entrar</button>
+          <p class="form-message" id="loginMessage"></p>
+        </form>
+
+        <div class="edit-code hidden" id="editCodeSection">
+          <h2>Alterar Código</h2>
+          <label for="newCode">Novo código</label>
+          <input type="text" id="newCode" placeholder="Digite um novo código">
+          <button class="primary-btn" id="saveCodeBtn">Salvar Código</button>
+          <p class="form-message" id="saveMessage"></p>
+        </div>
+      </div>
+    </div>
+  </main>
+  <script src="js/script.js"></script>
+</body>
+</html>

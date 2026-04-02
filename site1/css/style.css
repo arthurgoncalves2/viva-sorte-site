@@ -1,0 +1,246 @@
+:root {
+  --bg-start: #0b3d91;
+  --bg-end: #0f77d6;
+  --gold: #f9c74f;
+  --text-light: #f8fafc;
+  --text-dark: #0f172a;
+  --card-bg: rgba(255, 255, 255, 0.12);
+  --card-dark: #111827;
+  --btn-blue: #2563eb;
+  --btn-blue-hover: #1d4ed8;
+  --shadow: 0 20px 40px rgba(15, 23, 42, 0.18);
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html, body {
+  min-width: 0;
+  overflow-x: hidden;
+}
+
+body {
+  overflow-wrap: break-word;
+  word-break: break-word;
+  margin: 0;
+  min-height: 100vh;
+  font-family: 'Inter', system-ui, sans-serif;
+  color: var(--text-light);
+  background: linear-gradient(180deg, rgba(11, 61, 145, 0.72), rgba(15, 119, 214, 0.72)),
+              radial-gradient(circle at top, rgba(255, 255, 255, 0.16), transparent 25%),
+              url('../images/viva-sorte-fundo.png') center/cover no-repeat;
+  background-blend-mode: overlay, normal;
+}
+
+.page {
+  display: grid;
+  place-items: center;
+  min-height: 100vh;
+  padding: 2rem;
+}
+
+.card {
+  width: min(100%, 520px);
+  background: rgba(255, 255, 255, 0.12);
+  border: 1px solid rgba(255, 255, 255, 0.18);
+  border-radius: 28px;
+  padding: 2.4rem;
+  box-shadow: var(--shadow);
+  backdrop-filter: blur(18px);
+}
+
+.home-card {
+  background: rgba(5, 18, 50, 0.96);
+  border-color: rgba(255, 255, 255, 0.12);
+}
+
+.home-card h1,
+.prize-card h1 {
+  margin: 0 0 1.4rem;
+  font-size: clamp(2rem, 4vw, 3.2rem);
+  line-height: 1.05;
+  text-align: center;
+}
+
+.home-card h1 {
+  animation: floatTitle 3s ease-in-out infinite;
+}
+
+.prize-value {
+  margin: 0 auto 1.6rem;
+  font-size: clamp(2rem, 5vw, 3.6rem);
+  font-weight: 800;
+  text-align: center;
+  color: var(--gold);
+}
+
+.description {
+  display: grid;
+  gap: 1rem;
+  margin-bottom: 2rem;
+  color: rgba(248, 250, 252, 0.92);
+  font-size: 1rem;
+  line-height: 1.8;
+  text-align: center;
+}
+
+.subtitle {
+  margin: 0 0 1.4rem;
+  text-align: center;
+  color: rgba(248, 250, 252, 0.84);
+}
+
+button {
+  font: inherit;
+  border: none;
+  cursor: pointer;
+}
+
+.primary-btn,
+.secondary-btn {
+  min-width: 220px;
+  padding: 1rem 1.4rem;
+  border-radius: 999px;
+  font-size: 1rem;
+  font-weight: 700;
+  transition: transform 0.2s ease, box-shadow 0.2s ease, background 0.2s ease;
+}
+
+.primary-btn {
+  background: linear-gradient(135deg, #3b82f6, #2563eb);
+  color: #fff;
+  box-shadow: 0 18px 30px rgba(59, 130, 246, 0.28);
+  animation: pulse 2.4s ease-in-out infinite, glow 3.2s ease-in-out infinite;
+}
+
+.primary-btn:hover {
+  transform: scale(1.03);
+}
+
+.secondary-btn {
+  background: rgba(255, 255, 255, 0.12);
+  color: var(--text-light);
+  border: 1px solid rgba(255, 255, 255, 0.18);
+  box-shadow: 0 12px 24px rgba(15, 23, 42, 0.16);
+}
+
+.secondary-btn:hover {
+  transform: translateY(-2px);
+}
+
+.actions {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 1rem;
+  margin-top: 1.8rem;
+}
+
+.code-box {
+  margin: 0 auto;
+  max-width: 300px;
+  padding: 1.6rem 1.4rem;
+  border-radius: 22px;
+  background: rgba(255, 255, 255, 0.06);
+  border: 1px solid rgba(255, 255, 255, 0.16);
+  text-align: center;
+  font-size: 1.4rem;
+  letter-spacing: 0.24em;
+}
+
+.hidden {
+  display: none !important;
+}
+
+.admin-panel {
+  margin-top: 2rem;
+}
+
+.form-card,
+.edit-code {
+  display: grid;
+  gap: 1rem;
+  padding: 1.8rem;
+  border-radius: 22px;
+  background: rgba(15, 23, 42, 0.9);
+  border: 1px solid rgba(255, 255, 255, 0.12);
+}
+
+.form-card h2,
+.edit-code h2 {
+  margin: 0;
+  font-size: 1.4rem;
+  color: var(--text-light);
+}
+
+label {
+  font-size: 0.95rem;
+  color: rgba(248, 250, 252, 0.76);
+}
+
+input[type="text"],
+input[type="password"] {
+  width: 100%;
+  padding: 0.95rem 1rem;
+  border-radius: 16px;
+  border: 1px solid rgba(255, 255, 255, 0.16);
+  background: rgba(255, 255, 255, 0.08);
+  color: #f8fafc;
+}
+
+input::placeholder {
+  color: rgba(248, 250, 252, 0.5);
+}
+
+.form-message {
+  margin: 0;
+  color: #f8fafc;
+  opacity: 0.9;
+}
+
+@keyframes pulse {
+  0%, 100% { transform: scale(1); }
+  50% { transform: scale(1.02); }
+}
+
+@keyframes floatTitle {
+  0%, 100% { transform: translateY(0); }
+  50% { transform: translateY(-8px); }
+}
+
+@keyframes glow {
+  0%, 100% { box-shadow: 0 18px 30px rgba(59, 130, 246, 0.28); }
+  50% { box-shadow: 0 24px 44px rgba(59, 130, 246, 0.4); }
+}
+
+@media (max-width: 640px) {
+  .card {
+    padding: 1.8rem;
+    border-radius: 24px;
+  }
+
+  .actions {
+    flex-direction: column;
+  }
+
+  .primary-btn,
+  .secondary-btn {
+    width: 100%;
+  }
+}
+
+.prize-page {
+  background: linear-gradient(180deg, rgba(3, 7, 28, 0.92), rgba(8, 12, 54, 0.96)),
+              url('../images/viva-sorte-fundo.png') center/cover no-repeat;
+  background-blend-mode: overlay;
+}
+
+.prize-card {
+  background: rgba(15, 23, 42, 0.95);
+}
+
+body.prize-page {
+  background: radial-gradient(circle at top, rgba(99, 102, 241, 0.22), transparent 20%),
+              linear-gradient(180deg, #020617 0%, #090b1f 100%);
+}
